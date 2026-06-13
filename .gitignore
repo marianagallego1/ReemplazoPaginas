@@ -1,0 +1,34 @@
+# Entorno virtual
+venv/
+.venv/
+env/
+
+# Bytecode de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Entornos y secretos
+.env
+.env.*
+
+# Resultados generados (reproducibles con python src/main.py)
+data/output/*.csv
+results/plots/*.png
+
+# Herramientas de prueba y cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operativo
+Thumbs.db
+Desktop.ini
+.DS_Store
